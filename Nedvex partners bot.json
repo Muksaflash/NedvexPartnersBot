@@ -2995,7 +2995,7 @@
     },
     {
       "parameters": {
-        "chatId": "={{ $json.chatId }}",
+        "chatId": "=-1003011613885",
         "text": "={{ $json.text }}",
         "additionalFields": {
           "appendAttribution": false,
