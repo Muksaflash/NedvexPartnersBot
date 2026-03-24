@@ -1868,7 +1868,7 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        3808,
+        3728,
         1952
       ],
       "id": "6f1d5e4c-6fac-4c34-bcc9-8e8e0f5e5deb",
@@ -2054,7 +2054,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        1920,
+        1824,
         2592
       ],
       "id": "e8c1bd7b-5b9b-4820-8a69-db6560d24091",
@@ -2068,7 +2068,7 @@
       "type": "n8n-nodes-base.xml",
       "typeVersion": 1,
       "position": [
-        2160,
+        2048,
         2592
       ],
       "id": "e857fa98-7e93-4d75-b41f-2ab729bf60d4",
@@ -2083,7 +2083,7 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        3408,
+        3328,
         2736
       ],
       "id": "d3d9f815-2dc4-4b7b-a3b1-4393e59e622b",
@@ -2175,7 +2175,7 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        3936,
+        3856,
         2416
       ],
       "id": "019c5d7e-8484-486b-bae0-6eaba17c0236",
@@ -2198,7 +2198,7 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        3664,
+        3584,
         2416
       ],
       "id": "d19323a8-b926-495a-ac9b-0fd8258306dc",
@@ -2230,7 +2230,7 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        1680,
+        1600,
         2592
       ],
       "id": "23bfe623-b410-4ac8-9c6a-bece42757474",
@@ -2416,7 +2416,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        1920,
+        1952,
         4368
       ],
       "id": "cd31088e-2a83-4634-b081-3eea77e925cc",
@@ -2430,7 +2430,7 @@
       "type": "n8n-nodes-base.xml",
       "typeVersion": 1,
       "position": [
-        2176,
+        2160,
         4368
       ],
       "id": "0cd3ce71-6fa4-4ea7-bd2d-1579af224229",
@@ -2602,6 +2602,12 @@
               "name": "moneTelegram",
               "value": "=https://t.me/+TVBLsnY_YG05NDUy",
               "type": "string"
+            },
+            {
+              "id": "02c35008-ad2d-4ffa-8b55-e166dfc158a7",
+              "name": "volnaResidencesTelegram",
+              "value": "https://t.me/+2k2V-smBDi5jYjAy",
+              "type": "string"
             }
           ]
         },
@@ -2733,7 +2739,7 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        4048,
+        3968,
         1968
       ],
       "id": "b38067b2-def5-4626-adfc-2f78e71511e7",
@@ -2759,7 +2765,7 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        4160,
+        4080,
         2416
       ],
       "id": "bf17b3c2-6b4b-4e1f-9ac5-0272d856a8ca",
@@ -2785,7 +2791,7 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        3936,
+        3856,
         2736
       ],
       "id": "d404c6b5-0e90-4931-980d-a61f33fae8c0",
@@ -2989,7 +2995,7 @@
     },
     {
       "parameters": {
-        "chatId": "={{ $json.chatId }}",
+        "chatId": "=-1003011613885",
         "text": "={{ $json.text }}",
         "additionalFields": {
           "appendAttribution": false,
@@ -3324,7 +3330,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        4240,
+        4160,
         1968
       ],
       "id": "cfd16481-bf50-4230-8dd1-529c353cd4e4",
@@ -3338,7 +3344,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        4368,
+        4288,
         2416
       ],
       "id": "7af4301e-8f31-4d6f-a435-4d326ac1ca2b",
@@ -3352,7 +3358,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        4160,
+        4080,
         2736
       ],
       "id": "efd79240-76c6-458b-b79c-0d96c25b83b9",
@@ -4109,7 +4115,7 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        3664,
+        3584,
         2736
       ],
       "id": "8f3a27c8-8a91-412b-84bc-9e11fa266d40",
@@ -4207,7 +4213,7 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
       "position": [
-        2384,
+        2304,
         2592
       ],
       "id": "16ca9a9c-9b87-4c19-b889-40699dd92110",
@@ -4241,7 +4247,7 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
       "position": [
-        3280,
+        3200,
         2352
       ],
       "id": "a1893bea-f5e2-4b0e-a12e-644c4bdc42c2",
@@ -4249,12 +4255,12 @@
     },
     {
       "parameters": {
-        "jsCode": "// Dynamic price categories for one-output Code node\n// - 1 category if <=2 lots OR (max-min) < 1M\n// - else 4 equal-width bands from floor(min,10M) to ceil(max,10M), rounded to 1M\n\nconst ONE_M = 1_000_000;\nconst TEN_M = 10_000_000;\n\nconst fmtM = n => (n / ONE_M).toLocaleString('ru-RU', { maximumFractionDigits: 0 });\nconst toArray = v => Array.isArray(v) ? v : (v == null ? [] : [v]);\nconst label = (lo, hi) => `${fmtM(lo)}–${fmtM(hi)} млн`;\n\nconst root = $input.first().json;\n\n// 1) Собираем цены из фида (XML->JSON должен быть перед этим)\nconst prices = [];\nconst complexes = toArray(root?.complexes?.complex ?? root?.complex ?? []);\nfor (const c of complexes) {\n  const buildings = toArray(c?.buildings?.building ?? c?.building);\n  for (const b of buildings) {\n    const flats = toArray(b?.flats?.flat ?? b?.flat);\n    for (const f of flats) {\n      const p = Number(String(f?.price ?? '').replace(/[^\\d.]/g, ''));\n      if (Number.isFinite(p)) prices.push(p);\n    }\n  }\n}\n\n// 2) Пустой фид — пустые категории\nif (!prices.length) {\n  return [{ json: { category1: '', category2: '', category3: '', category4: '' } }];\n}\n\nconst minP = Math.min(...prices);\nconst maxP = Math.max(...prices);\n\n// 3) Условия \"одна категория\"\nconst fewLots = prices.length <= 2;\nconst tightSpread = (maxP - minP) < ONE_M;\n\nif (fewLots || tightSpread) {\n  const lo = Math.floor(minP / ONE_M) * ONE_M;\n  const hi = Math.ceil (maxP / ONE_M) * ONE_M;\n  return [{ json: { category1: label(lo, hi), category2: '', category3: '', category4: '' } }];\n}\n\n// 4) Иначе — 4 равных интервала в рамках десятков миллионов\nconst lo10 = Math.floor(minP / TEN_M) * TEN_M; // напр. 30_000_000\nconst hi10 = Math.ceil (maxP / TEN_M) * TEN_M; // напр. 100_000_000\n\nconst rawStep = (hi10 - lo10) / 4;             // может быть нецелым\nconst bounds = Array.from({ length: 5 }, (_, i) => lo10 + rawStep * i);\n\n// Округляем каждую границу до 1 млн\nfor (let i = 0; i < bounds.length; i++) {\n  bounds[i] = Math.round(bounds[i] / ONE_M) * ONE_M;\n}\n// Фиксируем внешние границы точно\nbounds[0] = lo10;\nbounds[4] = hi10;\n\n// Гарантируем строгую монотонность (минимум шаг 1 млн)\nfor (let i = 1; i < 4; i++) {\n  if (bounds[i] <= bounds[i - 1]) bounds[i] = bounds[i - 1] + ONE_M;\n}\n// ещё раз фиксируем последний на случай \"перекачки\"\nif (bounds[3] >= bounds[4]) bounds[3] = bounds[4] - ONE_M;\n\n// 5) Собираем подписи\nconst labels = [\n  label(bounds[0], bounds[1]),\n  label(bounds[1], bounds[2]),\n  label(bounds[2], bounds[3]),\n  label(bounds[3], bounds[4]),\n];\n\n// 6) Один item, четыре поля (или пустые строки, если когда-нибудь решишь вернуть меньше)\nreturn [{\n  json: {\n    category1: labels[0] || '',\n    category2: labels[1] || '',\n    category3: labels[2] || '',\n    category4: labels[3] || '',\n  },\n}];"
+        "jsCode": "\nconst ONE_M = 1_000_000;\nconst TEN_M = 10_000_000;\nconst HUNDRED_M = 100_000_000;\n\nconst fmtM = n => (n / ONE_M).toLocaleString('ru-RU', { maximumFractionDigits: 0 });\nconst toArray = v => Array.isArray(v) ? v : (v == null ? [] : [v]);\nconst label = (lo, hi) => `${fmtM(lo)}–${fmtM(hi)} млн`;\n\nconst root = $input.first().json;\n\n\nconst prices = [];\nconst complexes = toArray(root?.complexes?.complex ?? root?.complex ?? []);\nfor (const c of complexes) {\n  const buildings = toArray(c?.buildings?.building ?? c?.building);\n  for (const b of buildings) {\n    const flats = toArray(b?.flats?.flat ?? b?.flat);\n    for (const f of flats) {\n      const p = Number(String(f?.price ?? '').replace(/[^\\d.]/g, ''));\n      if (Number.isFinite(p)) prices.push(p);\n    }\n  }\n}\n\nfunction makeBandsForSet(setPrices, desiredBandsMax) {\n  if (!setPrices.length) return [];\n\n  const minP = Math.min(...setPrices);\n  const maxP = Math.max(...setPrices);\n\n  const fewLots = setPrices.length <= 2;\n  const tightSpread = (maxP - minP) < ONE_M;\n\n\n  if (fewLots || tightSpread) {\n    const lo = Math.floor(minP / ONE_M) * ONE_M;\n    const hi = Math.ceil (maxP / ONE_M) * ONE_M;\n    const adjLo = lo === hi ? Math.max(0, lo - ONE_M) : lo;\n    const adjHi = lo === hi ? hi + ONE_M : hi;\n    return [label(adjLo, adjHi)];\n  }\n\n\n  const lo10 = Math.floor(minP / TEN_M) * TEN_M;\n  const hi10 = Math.ceil (maxP / TEN_M) * TEN_M;\n\n  const bands = Math.max(2, Math.min(desiredBandsMax, 10));\n  const rawStep = (hi10 - lo10) / bands;\n  const bounds = Array.from({ length: bands + 1 }, (_, i) => lo10 + rawStep * i);\n\n  for (let i = 0; i < bounds.length; i++) {\n    bounds[i] = Math.round(bounds[i] / ONE_M) * ONE_M;\n  }\n  bounds[0] = lo10;\n  bounds[bounds.length - 1] = hi10;\n\n  for (let i = 1; i < bounds.length; i++) {\n    if (bounds[i] <= bounds[i - 1]) bounds[i] = bounds[i - 1] + ONE_M;\n  }\n  const last = bounds.length - 1;\n  if (bounds[last - 1] >= bounds[last]) bounds[last - 1] = bounds[last] - ONE_M;\n\n  const labels = [];\n  for (let i = 0; i < bounds.length - 1; i++) {\n    labels.push(label(bounds[i], bounds[i + 1]));\n  }\n  return labels;\n}\n\n\nif (!prices.length) {\n  return [{\n    json: {\n      category1: '', category2: '', category3: '', category4: '',\n    },\n  }];\n}\n\n\nconst highTier = prices.filter(p => p > HUNDRED_M);\nconst lowTier  = prices.filter(p => p <= HUNDRED_M);\n\n/** @type {string[]} */\nlet labels = [];\n\nif (highTier.length === 0) {\n  // Нет премиума — как раньше (до 4 полос)\n  labels = makeBandsForSet(prices, 4);\n} else {\n  const lowLabels = makeBandsForSet(lowTier, 3);\n\n  // Премиум-диапазон объединяем в одну полосу\n  const hiMin = Math.min(...highTier);\n  const hiMax = Math.max(...highTier);\n  let hiLo = Math.floor(hiMin / ONE_M) * ONE_M;\n  let hiHi = Math.ceil (hiMax / ONE_M) * ONE_M;\n  if (hiLo === hiHi) { hiLo = Math.max(0, hiLo - ONE_M); hiHi += ONE_M; }\n\n  labels = [...lowLabels, label(hiLo, hiHi)];\n}\n\n\nconst padded = Array.from({ length: 4 }, (_, i) => labels[i] ?? '');\n\n/** @type {Record<string, unknown>} */\nconst out = {\n  category1: padded[0],\n  category2: padded[1],\n  category3: padded[2],\n  category4: padded[3],\n};\n\nreturn [{ json: out }];"
       },
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        2816,
+        2736,
         2448
       ],
       "id": "662399a7-3be6-44ab-9f4e-5625f89ededf",
@@ -4267,7 +4273,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        2784,
+        2704,
         2672
       ],
       "id": "3247fdda-210d-4c77-ada4-571c059372ef",
@@ -4455,7 +4461,7 @@
       },
       "type": "n8n-nodes-base.stickyNote",
       "position": [
-        4624,
+        4496,
         2352
       ],
       "typeVersion": 1,
@@ -4684,7 +4690,7 @@
       },
       "type": "n8n-nodes-base.stickyNote",
       "position": [
-        2000,
+        1888,
         2416
       ],
       "typeVersion": 1,
@@ -4698,8 +4704,8 @@
       },
       "type": "n8n-nodes-base.stickyNote",
       "position": [
-        2752,
-        2208
+        2608,
+        2224
       ],
       "typeVersion": 1,
       "id": "b1b023e8-7dd3-415c-b577-2e01101927a8",
@@ -4711,8 +4717,8 @@
       },
       "type": "n8n-nodes-base.stickyNote",
       "position": [
-        3600,
-        2224
+        3536,
+        2208
       ],
       "typeVersion": 1,
       "id": "9d4e49d8-7a6a-4ccf-84fd-4d59d2d26d41",
@@ -4726,8 +4732,8 @@
       },
       "type": "n8n-nodes-base.stickyNote",
       "position": [
-        2736,
-        2848
+        2560,
+        2864
       ],
       "typeVersion": 1,
       "id": "7a85f076-76d5-401e-8e45-379aa406fecb",
@@ -4740,8 +4746,8 @@
       },
       "type": "n8n-nodes-base.stickyNote",
       "position": [
-        3328,
-        2912
+        3264,
+        2928
       ],
       "typeVersion": 1,
       "id": "3f9b3d22-71a5-4e12-b31d-541c9c1e80af",
@@ -6381,7 +6387,7 @@
     "timezone": "Europe/Moscow",
     "callerPolicy": "workflowsFromSameOwner"
   },
-  "versionId": "3494b0aa-b539-4f80-beef-66e196150bd9",
+  "versionId": "5293e2a8-8281-4ac2-98ec-8e9519090854",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "d8499c2e69e834806d7a3ae76df051c0c1ac884930ab01ca4c2fc3e8d3398876"
